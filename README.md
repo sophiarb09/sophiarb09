@@ -1,16 +1,34 @@
-## Hi there 👋
+# 💻 Olá! Eu sou Sophia Rosa de Barros 
 
-<!--
-**sophiarb09/sophiarb09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Desenvolvedora Web | Back-end e Banco de Dados
 
-Here are some ideas to get you started:
+Bem-vindo ao meu espaço de código! 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔗 **Veja meu portfólio completo aqui:** **sophiarb09.github.io/sophiarb09/**
+
+---
+
+## 🛠️ Tecnologias que domino
+
+- 🟢 JavaScript
+- 💚 Node.js
+- 🐘 PostgreSQL
+- 📦 Sequelize
+- 🟠 HTML
+- 🎨 CSS
+- 🔗 APIs REST
+- 📐 Arquitetura MVC
+
+---
+
+## ⭐ Projetos em Destaque
+
+-  **Ticket** — Sistema de gerenciamento de chamados
+-  **Mundo Senai Pizza** — Sistema de pedidos para pizzaria
+-  **Projeto Limpeza** — Sistema de agendamento de serviços
+
+---
+
+## 📫 Contato
+- 💼 **99Freelas:** dev_sophia_rosa_barros
+- 📧 **E-mail:** sophiarb2009@gmail.com
